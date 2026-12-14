@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "מוריד קבצים מהדף",
+  "version": "2.0",
+  "description": "מזהה את הקבצים שהדף טוען (תמונות, PDF, מסמכים, וידאו, שמע, זרמי HLS וקבצים מוטמעים מ-Google Drive), כולל גלילה אוטומטית לדפים ארוכים, בחירת איכות וידאו, איחוד תמונות ל-PDF והמרה ל-MP3.",
+  "permissions": ["storage", "scripting", "downloads", "webRequest", "tabs"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "background.js" },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "מוריד קבצים מהדף",
+    "default_icon": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" }
+  },
+  "icons": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" }
+}
